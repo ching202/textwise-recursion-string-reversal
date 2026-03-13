@@ -1,0 +1,14 @@
+{
+  "name": "textwise-recursion-string-reversal",
+  "version": "1.0.0",
+  "description": "Recursive string reversal for TextWise interview exercise",
+  "main": "reverseString.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "Kyle Kitching",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

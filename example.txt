@@ -1,0 +1,14 @@
+Input: hello
+
+reverse("hello")
+reverse("ello") + "h"
+reverse("llo") + "e"
+reverse("lo") + "l"
+reverse("o") + "l"
+
+Return:
+o
+ol
+oll
+olle
+olleh
